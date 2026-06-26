@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-24T22:47:53 IST" name="Suite" finished-at="2026-06-24T22:48:07 IST" duration-ms="13906">
+    <groups>
+    </groups>
+    <test started-at="2026-06-24T22:47:53 IST" name="Test" finished-at="2026-06-24T22:48:07 IST" duration-ms="13906">
+      <class name="testScript.ManageContactTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testScript.ManageContactTest@565f390]" started-at="2026-06-24T22:47:53 IST" name="initializeBrowser" finished-at="2026-06-24T22:48:01 IST" duration-ms="8336" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyWhetherUserIsAbleToEditContactDetails()[pri:0, instance:testScript.ManageContactTest@565f390]" started-at="2026-06-24T22:48:01 IST" name="verifyWhetherUserIsAbleToEditContactDetails" finished-at="2026-06-24T22:48:07 IST" duration-ms="5475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherUserIsAbleToEditContactDetails -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.ManageContactTest@565f390]" started-at="2026-06-24T22:48:07 IST" name="closeBrowser" finished-at="2026-06-24T22:48:07 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherUserIsAbleToEditContactDetails status=SUCCESS method=ManageContactTest.verifyWhetherUserIsAbleToEditContactDetails()[pri:0, instance:testScript.ManageContactTest@565f390] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.ManageContactTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
